@@ -1,0 +1,2 @@
+Textbook link
+[Textbook](https://cobalt.champlain.edu/login?url=https://learning.oreilly.com/library/view/-/9780134393193/?ar&orpq&email=%5Eu)
