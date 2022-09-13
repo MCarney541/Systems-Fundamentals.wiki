@@ -1,0 +1,1 @@
+When data is pulled and shown with translation, you can also see some of the data held about the file, not just what makes it up. Signed binary means that the left most value is negative while the other values are positive. Unsigned is just regular binary.
